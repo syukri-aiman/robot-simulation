@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Robotic Arm Simulation</title>
+    <style>
+      /* Remove scrollbars and reset margins so the 3D canvas fills the screen */
+      body {
+        margin: 0;
+        overflow: hidden;
+        background-color: #111111;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-CJQcaBUV.js"></script>
+  </head>
+  <body>
+    <div id="telemetry-dashboard">
+  <h2>Robot Telemetry</h2>
+  <div class="data-row">Base Angle: <span id="base-val">0°</span></div>
+  <div class="data-row">Shoulder Angle: <span id="shoulder-val">0°</span></div>
+  <div class="data-row">Elbow Angle: <span id="elbow-val">0°</span></div>
+  <div class="data-row">Gripper Status: <span id="gripper-val">50%</span></div>
+  <hr style="border: 0; border-top: 1px solid #444; margin: 10px 0;">
+  <small style="color: #888;">Controls: A/D (Base) | W/S (Shoulder) | Q/E (Elbow)</small>
+</div>
+  </body>
+</html>
