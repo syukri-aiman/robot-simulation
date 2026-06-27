@@ -1,0 +1,36 @@
+#telemetry-dashboard {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(5px);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  pointer-events: none; /* Allows clicks to pass through to orbit the camera */
+  min-width: 220px;
+}
+
+#telemetry-dashboard h2 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #ddaa00; /* Matching our robot color */
+}
+
+.data-row {
+  font-size: 14px;
+  margin: 6px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.data-row span {
+  font-family: monospace;
+  font-weight: bold;
+  color: #00ffaa; /* Tech green value color */
+}
